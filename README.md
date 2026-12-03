@@ -78,7 +78,10 @@ Adopting the standard in a new project:
    an existing repository.
 2. Follow the initialization flow in
    [`docs/development/project-initialization.md`](docs/development/project-initialization.md).
-3. Replace all clearly marked placeholders (for example `OWNER/REPO`).
+3. Replace all clearly marked placeholders (for example `OWNER/REPO`). The
+   central EpycSolutions Group contact values (support, contact and Discord) are
+   **not** placeholders and MUST NOT be replaced with invented project
+   addresses.
 4. Configure the required branch protection rules described in
    [`docs/operations/branch-protection.md`](docs/operations/branch-protection.md).
 
@@ -167,8 +170,33 @@ When adopting this standard, respect the license of the adopting project and do
 not create or modify a `LICENSE` file without an explicit decision (see
 [`docs/development/dependency-and-open-source.md`](docs/development/dependency-and-open-source.md)).
 
-## 19. Support and contact
+## 19. Support
 
-Support and contact details are not yet defined for this repository. Replace
-this section with the actual support channel and a reachable contact address
-before publication. Do not publish placeholder contacts as if they were real.
+Technical questions and problems are handled by the central EpycSolutions Group
+support:
+
+- **Email:** [support@epycsolutions-group.eu](mailto:support@epycsolutions-group.eu)
+
+See [SUPPORT.md](SUPPORT.md) for what a support request should contain. Security
+vulnerabilities MUST NOT be reported through this channel; follow the private
+process in [SECURITY.md](SECURITY.md).
+
+## 20. Contact
+
+General business and other enquiries:
+
+- **Email:** [contact@epycsolutions-group.eu](mailto:contact@epycsolutions-group.eu)
+
+## 21. Community
+
+EpycSolutions Group uses Discord as the official community and communication
+platform:
+
+- **Discord:** [EpycSolutions Group Discord](https://discord.gg/fRQTnHYrek)
+
+> [!NOTE]
+> The addresses above are the central EpycSolutions Group standard values
+> delivered by this template. They MUST NOT be replaced with invented,
+> project-specific addresses during initialization. Project-specific support or
+> contact options MAY only be added when explicitly provided by the project
+> owner, in addition to the values above.

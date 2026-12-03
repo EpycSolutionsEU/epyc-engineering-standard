@@ -10,19 +10,20 @@ vulnerability.
 
 ## Reporting a vulnerability
 
-Report suspected vulnerabilities privately using **GitHub Private Vulnerability
-Reporting**:
+Report suspected vulnerabilities **privately**, using one of the following
+channels:
 
-1. Open the repository's **Security** tab.
-2. Choose **Report a vulnerability**.
-3. Describe the issue, the affected component and the potential impact.
+1. **Email (preferred):** send the report to
+   [support@epycsolutions-group.eu](mailto:support@epycsolutions-group.eu) with
+   the subject line **`[SECURITY]`**.
+2. **GitHub Private Vulnerability Reporting:** open the repository's
+   **Security** tab, choose **Report a vulnerability**, and describe the issue,
+   the affected component and the potential impact.
 
 > [!IMPORTANT]
-> A monitored security contact must be defined before publication.
-> Replace or confirm the placeholder below. Do not publish a placeholder as if
-> it were a real, monitored address.
-
-- **Security contact (alternative):** `<SECURITY_CONTACT_PLACEHOLDER>`
+> Security vulnerabilities MUST **not** be reported publicly - neither through
+> GitHub issues or pull requests, nor through Discord or any other public
+> channel. Use only the private channels listed above.
 
 ### What to include
 

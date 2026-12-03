@@ -31,6 +31,9 @@ dates, features or fixes.
   exceptions).
 - Agent templates under `agents/templates/` (agent, task, approval, report,
   incident) and role definitions under `agents/roles/`.
+- Central EpycSolutions Group support, contact and community channels
+  (`SUPPORT.md`), referenced consistently from `README.md`, `SECURITY.md`,
+  `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md` and the GitHub issue templates.
 
 ### Changed
 
